@@ -1,0 +1,225 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f7f4ed;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+    padding: 35px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 65px;
+}
+
+/* Apple body */
+.apple {
+    position: relative;
+    width: 250px;
+    height: 240px;
+    margin: 0 auto 40px;
+
+    background: radial-gradient(
+        ellipse at 35% 25%,
+        #ff8585 0%,
+        #ff3b3b 25%,
+        #e60018 55%,
+        #a80012 100%
+    );
+
+    border-radius: 48% 48% 45% 45% / 43% 43% 57% 57%;
+
+    box-shadow:
+        inset -15px -20px 25px rgba(100, 0, 0, 0.3),
+        inset 10px 10px 20px rgba(255, 255, 255, 0.2),
+        0 15px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Top indentation */
+.apple::before {
+    content: "";
+
+    position: absolute;
+
+    width: 90px;
+    height: 35px;
+
+    top: -8px;
+    left: 80px;
+
+    background: #f7f4ed;
+
+    border-radius: 50%;
+}
+
+/* Bottom indentation */
+.apple::after {
+    content: "";
+
+    position: absolute;
+
+    width: 35px;
+    height: 20px;
+
+    bottom: -2px;
+    left: 108px;
+
+    background: #a80012;
+
+    border-radius: 50%;
+}
+
+/* Stem */
+.stem {
+    position: absolute;
+
+    width: 14px;
+    height: 65px;
+
+    top: -52px;
+    left: 119px;
+
+    background: linear-gradient(
+        to right,
+        #4a260e,
+        #95602e,
+        #5b3215
+    );
+
+    border-radius: 50% 50% 20% 20%;
+
+    transform: rotate(-8deg);
+
+    z-index: 3;
+}
+
+/* Leaf */
+.leaf {
+    position: absolute;
+
+    width: 85px;
+    height: 45px;
+
+    top: -55px;
+    left: 130px;
+
+    background: linear-gradient(
+        135deg,
+        #a8e66b,
+        #4caa35,
+        #237b25
+    );
+
+    border-radius: 0 100% 0 100%;
+
+    transform: rotate(-15deg);
+
+    box-shadow:
+        inset 3px 3px 8px rgba(255, 255, 255, 0.3);
+
+    z-index: 4;
+}
+
+/* Leaf vein */
+.leaf-vein {
+    position: absolute;
+
+    width: 65px;
+    height: 2px;
+
+    top: 23px;
+    left: 5px;
+
+    background: #c9f49c;
+
+    transform: rotate(-28deg);
+
+    border-radius: 50%;
+}
+
+/* Main shine */
+.highlight {
+    position: absolute;
+
+    width: 25px;
+    height: 80px;
+
+    top: 45px;
+    left: 35px;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.65),
+        rgba(255, 255, 255, 0.05)
+    );
+
+    border-radius: 50%;
+
+    transform: rotate(25deg);
+}
+
+/* Small shine */
+.highlight-small {
+    position: absolute;
+
+    width: 10px;
+    height: 35px;
+
+    top: 130px;
+    left: 25px;
+
+    background: rgba(255, 255, 255, 0.2);
+
+    border-radius: 50%;
+
+    transform: rotate(20deg);
+}
+
+/* Button */
+button {
+    padding: 12px 30px;
+
+    background: #e60018;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #a80012;
+    transform: scale(1.05);
+}
+
+/* Animation */
+@keyframes appleBounce {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.08);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
