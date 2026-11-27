@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TenancyOS | Automated Property Management for Landlords</title>
+    <meta
+      name="description"
+      content="Automate rent collection, maintenance dispatch, and tenant messaging across residential portfolios from 10 to 500 units with TenancyOS."
+    />
+    <!-- Open Graph tags -->
+    <meta property="og:title" content="TenancyOS | Automated Property Management for Landlords" />
+    <meta
+      property="og:description"
+      content="Automate rent collection, maintenance dispatch, and tenant messaging across residential portfolios from 10 to 500 units with TenancyOS."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/og-preview.png" />
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TenancyOS | Automated Property Management for Landlords" />
+    <meta
+      name="twitter:description"
+      content="Automate rent collection, maintenance dispatch, and tenant messaging across residential portfolios from 10 to 500 units with TenancyOS."
+    />
+
+    <!-- Branded Favicon SVG -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23181818'/%3E%3Cpath d='M16 6L7 13v13h6v-8h6v8h6V13L16 6z' fill='%23FFFFFF'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%2310B981'/%3E%3C/svg%3E"
+    />
+
+    <!-- Typography: Manrope (Primary) and Geist Mono (Numeric/Data UI). Zero Inter, Roboto, Arial, Helvetica per B1 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- FAQ Schema for AEO (Answer Engine Optimization) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How quickly can I migrate my existing properties?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most operators finish onboarding in under 15 minutes. Upload your rent roll spreadsheet, and our import wizard structures your units, active leases, and contact details automatically."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do my tenants have to download a mobile app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Tenants receive an SMS link to a lightweight web portal that works on any smartphone browser with zero app installation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does TenancyOS collect and deposit rent?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Payments flow through encrypted bank transfer or debit card. Standard deposits settle into your designated bank account within two business days."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when a tenant submits an urgent repair request?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The system classifies urgency using tenant photos and issue categories. High priority plumbing or heating tickets notify your preferred contractor immediately via text message."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is a credit card required to start the trial?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No credit card is required. You get full access to all features across your entire portfolio for 14 days without financial commitment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I manage multiple bank accounts and legal entities?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can assign individual bank accounts and tax identification numbers to specific properties or legal LLC entities within one master profile."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What accounting software integrates with TenancyOS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "TenancyOS exports clean general ledger entries directly compatible with QuickBooks, Xero, and standard CPA tax spreadsheets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel my subscription at any time?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can cancel at any point directly from account settings. You retain full access to export all lease records, tenant payment histories, and work orders."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#181818] text-[#FFFFFF] antialiased selection:bg-[#313131] selection:text-[#FFFFFF] min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+

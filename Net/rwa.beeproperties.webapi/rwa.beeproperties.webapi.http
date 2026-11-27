@@ -1,0 +1,6 @@
+@rwa.beeproperties.webapi_HostAddress = http://localhost:5223
+
+GET {{rwa.beeproperties.webapi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
