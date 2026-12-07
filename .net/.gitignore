@@ -1,0 +1,39 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio and VS Code
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.iml
+
+# Visual Studio Code
+.vscode/*
+
+# .NET build/test output
+*.dll
+*.exe
+*.pdb
+TestResults/
+artifacts/
+publish/
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# ASP.NET secrets
+secrets.json
+**/secrets.json
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
