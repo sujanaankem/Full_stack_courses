@@ -1,0 +1,321 @@
+{
+  "phase": "before",
+  "listMetrics": {
+    "rowCount": 17,
+    "brokenImgsCount": 9,
+    "brokenImgsSample": [
+      "https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?auto=format&fit=crop&w=400&q=80"
+    ],
+    "firstBrokenImgBox": {
+      "x": 1109,
+      "y": 486,
+      "w": 42,
+      "h": 32
+    },
+    "ctaText": "Log Maintenance Issue",
+    "ctaBox": {
+      "x": 1128,
+      "y": 91,
+      "w": 193,
+      "h": 30
+    },
+    "showingText": "Showing 17 of 22 work orders",
+    "showingBox": {
+      "x": 1118,
+      "y": 271,
+      "w": 184,
+      "h": 20
+    },
+    "sidebarText": "Services 4",
+    "sidebarBox": {
+      "x": 14,
+      "y": 210,
+      "w": 231,
+      "h": 40
+    },
+    "statusSelectBox": {
+      "x": 806,
+      "y": 263,
+      "w": 151,
+      "h": 36
+    },
+    "rejectedBtnBox": {
+      "x": 1213,
+      "y": 910,
+      "w": 69,
+      "h": 22
+    },
+    "rejectedBtnStyle": {
+      "bg": "rgb(254, 226, 226)",
+      "color": "rgb(153, 27, 27)"
+    },
+    "rejectedRowBox": {
+      "x": 296,
+      "y": 894,
+      "w": 1024,
+      "h": 52
+    },
+    "urgentRowBox": {
+      "x": 296,
+      "y": 842,
+      "w": 1024,
+      "h": 52
+    },
+    "firstImgBox": {
+      "x": 1109,
+      "y": 381,
+      "w": 42,
+      "h": 32
+    },
+    "tableBox": {
+      "x": 294,
+      "y": 338,
+      "w": 1025,
+      "h": 923
+    },
+    "paginationBox": null,
+    "allRowIds": [
+      "1 Power Community Common Area — Corridor Light Flickering Vikram Sharma Complete",
+      "2 Power Community Common Area — Corridor Light Flickering Vikram Sharma Complete",
+      "3 Street Lights Golden Apartment • Tower 2 Tower 2 • Floor 3 — corridor lights i",
+      "4 Lifts Golden Apartment • Tower 1 Tower 1 • Floor 18 — ieurier Kishore Assigned",
+      "5 Staff Golden Apartment • Tower 3 bvhhjhvhvhvhvbvvhv - Approved Manage",
+      "6 Pool Golden Apartment • Tower 1 swimming poolhjgvuvgghfgcfcfchbkjguygyufrtders",
+      "7 Generator Golden Apartment • Tower 1 power cut - Approved Manage",
+      "8 Fire Safety Golden Apartment • Tower 1 water - Approved Manage",
+      "9 Lifts Golden Apartment • Tower 1 lift issue - Approved 5 Manage",
+      "10 Lifts Golden Apartment • Tower 3 lift - Approved 4 Manage",
+      "11 Electrical Golden Apartment • tower -A • Flat 305 Common Area — 6th floor lig",
+      "12 Plumbing Golden Apartment • Tower 1 • Flat 305 fsrgdrgdrgdgdg — Bathroom flus"
+    ]
+  },
+  "rejectedScrollInfo": {
+    "rejectedBtnBox": {
+      "x": 1213,
+      "y": 519,
+      "w": 69,
+      "h": 22
+    },
+    "rejectedRowBox": {
+      "x": 296,
+      "y": 503,
+      "w": 1024,
+      "h": 52
+    },
+    "brokenImgBox": {
+      "x": 1109,
+      "y": 95,
+      "w": 42,
+      "h": 32
+    },
+    "urgentRowBox": {
+      "x": 296,
+      "y": 451,
+      "w": 1024,
+      "h": 52
+    },
+    "paginationBox": null
+  },
+  "pendingApprovalShowing": {
+    "showingText": "Showing 0 of 22 work orders",
+    "rows": 0
+  },
+  "openedSr13": true,
+  "modalMetricsTop": {
+    "imgSrc": "https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=1200&q=80",
+    "imgBox": {
+      "x": 353,
+      "y": 283,
+      "w": 647,
+      "h": 238
+    },
+    "reportedText": "Electrical Maintenance\nTime: Dec 11, 2026, 8:17 PM\n•\nTicket #SR-2026-00013\nRejected\n1. Issue Photo & Visual Evidence\nClick to Zoom\nChange Photo\nVerified Evidence Photo • High Resolution\n2. Description & Problem Details\n6th floor lights were blinking\nReported By: vinnu(flat 305, tower -a, golden apartment)\nRegistered: Dec 11, 2026, 8:17 PM\n3. Location Selection & Asset Mapping\nField 1: Place Name *\nGolden Tower 1\nField 2: Floor\n-- Select Floor --\nBasement P2\nBasement P1\nGround Floor\n1st Floor\n2nd Floor\n3rd Floor\n4th Floor\n5th Floor\n6th Floor\n7th Floor\n8th Floor\n9th Floor\n10th Floor\n11th Floor\n12th Floor\n13th Floor\n14th Floor\n15th Floor\n16th Floor\n17th Floor\n18th Floor\n19th Floor\n20th Floor\n21st Floor\n22nd Floor\n23rd Floor\n24th Floor\n25th Floor\n26th Floor\n27th Floor\n28th Floor\n29th Floor\n30th Floor\n31st Floor\n32nd Floor\nRooftop / Terrace\nField 4: Additional Location Details",
+    "reportedBox": {
+      "x": 310,
+      "y": 46,
+      "w": 740,
+      "h": 828
+    },
+    "labels": [
+      {
+        "text": "Change Photo",
+        "box": {
+          "x": 888,
+          "y": 247,
+          "w": 113,
+          "h": 25
+        }
+      },
+      {
+        "text": "Field 1: Place Name *",
+        "box": {
+          "x": 352,
+          "y": 783,
+          "w": 221,
+          "h": 18
+        }
+      },
+      {
+        "text": "Field 2: Floor",
+        "box": {
+          "x": 585,
+          "y": 783,
+          "w": 184,
+          "h": 18
+        }
+      },
+      {
+        "text": "Field 4: Additional Location Details",
+        "box": {
+          "x": 352,
+          "y": 855,
+          "w": 649,
+          "h": 18
+        }
+      }
+    ],
+    "textareaDisabled": false,
+    "textareaBox": {
+      "x": 352,
+      "y": 879,
+      "w": 649,
+      "h": 54
+    },
+    "placeDisabled": false,
+    "hasField3": false
+  },
+  "modalMetricsBottom": {
+    "reportedText": "Electrical Maintenance\nTime: Dec 11, 2026, 8:17 PM\n•\nTicket #SR-2026-00013\nRejected\n1. Issue Photo & Visual Evidence\nClick to Zoom\nChange Photo\nVerified Evidence Photo • High Resolution\n2. Description & Problem Details\n6th floor lights were blinking\nReported By: vinnu(flat 305, tower -a, golden apartment)\nRegistered: Dec 11, 2026, 8:17 PM\n3. Location Selection & Asset Mapping\nField 1: Place Name *\nGolden Tower 1\nField 2: Floor\n-- Select Floor --\nBasement P2\nBasement P1\nGround Floor\n1st Floor\n2nd Floor\n3rd Floor\n4th Floor\n5th Floor\n6th Floor\n7th Floor\n8th Floor\n9th Floor\n10th Floor\n11th Floor\n12th Floor\n13th Floor\n14th Floor\n15th Floor\n16th Floor\n17th Floor\n18th Floor\n19th Floor\n20th Floor\n21st Floor\n22nd Floor\n23rd Floor\n24th Floor\n25th Floor\n26th Floor\n27th Floor\n28th Floor\n29th Floor\n30th Floor\n31st Floor\n32nd Floor\nRooftop / Terrace\nField 4: Additional Location Details",
+    "reportedBox": {
+      "x": 310,
+      "y": 46,
+      "w": 740,
+      "h": 828
+    },
+    "fieldGridBox": {
+      "x": 352,
+      "y": 678,
+      "w": 649,
+      "h": 60
+    },
+    "sec3Box": {
+      "x": 310,
+      "y": 46,
+      "w": 740,
+      "h": 828
+    },
+    "labels": [
+      {
+        "text": "Change Photo",
+        "box": {
+          "x": 888,
+          "y": 142,
+          "w": 113,
+          "h": 25
+        }
+      },
+      {
+        "text": "Field 1: Place Name *",
+        "box": {
+          "x": 352,
+          "y": 678,
+          "w": 221,
+          "h": 18
+        }
+      },
+      {
+        "text": "Field 2: Floor",
+        "box": {
+          "x": 585,
+          "y": 678,
+          "w": 184,
+          "h": 18
+        }
+      },
+      {
+        "text": "Field 4: Additional Location Details",
+        "box": {
+          "x": 352,
+          "y": 750,
+          "w": 649,
+          "h": 18
+        }
+      }
+    ],
+    "textareaDisabled": false,
+    "textareaBox": {
+      "x": 352,
+      "y": 774,
+      "w": 649,
+      "h": 54
+    }
+  },
+  "submitMetrics": {
+    "headerText": "Submit Complaint",
+    "headerBox": {
+      "x": 288,
+      "y": 21,
+      "w": 159,
+      "h": 24
+    },
+    "h1Text": "Submit Common Area Complaint",
+    "h1Box": {
+      "x": 292,
+      "y": 91,
+      "w": 1029,
+      "h": 30
+    },
+    "submitBtnText": "Save",
+    "submitBtnBox": {
+      "x": 1172,
+      "y": 849,
+      "w": 107,
+      "h": 37
+    }
+  },
+  "networkReqs": [
+    {
+      "method": "GET",
+      "url": "http://localhost:3001/src/pages/MaintenanceDues.jsx?t=1797441982856"
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://bpm-backend-80wo.onrender.com/api/v1/service-requests?page=1&limit=100"
+    },
+    {
+      "method": "GET",
+      "url": "https://bpm-backend-80wo.onrender.com/api/v1/service-requests?page=1&limit=100"
+    },
+    {
+      "method": "GET",
+      "url": "http://bpm.runasp.net/api/Maintenance?page=1&pageSize=100"
+    },
+    {
+      "method": "GET",
+      "url": "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "method": "GET",
+      "url": "https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "method": "GET",
+      "url": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "method": "GET",
+      "url": "https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "method": "GET",
+      "url": "https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "method": "GET",
+      "url": "https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?auto=format&fit=crop&w=400&q=80"
+    }
+  ],
+  "failedImgs": []
+}

@@ -1,0 +1,160 @@
+{
+  "phase": "before",
+  "dashboardInfo": {
+    "cardText": "ACTIVE AGENCIES 2 Facility vendors",
+    "box": {
+      "x": 872,
+      "y": 135,
+      "w": 183,
+      "h": 105
+    }
+  },
+  "agenciesInfo": {
+    "activeText": "ACTIVE AGENCIES 1 1 operational",
+    "inactiveText": "INACTIVE AGENCIES 1 1 paused / expired",
+    "hasVedam": true,
+    "vedamPhoneText": "9999999999999",
+    "oneEmpText": "1 Employees",
+    "redBtnText": "Services",
+    "boxes": {
+      "activeStat": {
+        "x": 486,
+        "y": 137,
+        "w": 182,
+        "h": 104
+      },
+      "inactiveStat": {
+        "x": 679,
+        "y": 137,
+        "w": 182,
+        "h": 104
+      },
+      "vedamCard": {
+        "x": 778,
+        "y": 332,
+        "w": 470,
+        "h": 276
+      },
+      "vedamPhone": {
+        "x": 1018,
+        "y": 431,
+        "w": 200,
+        "h": 18
+      },
+      "oneEmpBtn": {
+        "x": 795,
+        "y": 505,
+        "w": 110,
+        "h": 24
+      },
+      "redServicesBtn": {
+        "x": 633,
+        "y": 559,
+        "w": 112,
+        "h": 36
+      }
+    }
+  },
+  "modalServicesInfo": {
+    "closeBtnAria": "",
+    "hasExpBadge": true,
+    "hasAvailBadge": true,
+    "hasIsoText": true,
+    "ctaText": "Redirect to Services",
+    "boxes": {
+      "closeBtn": {
+        "x": 947,
+        "y": 77,
+        "w": 32,
+        "h": 32
+      },
+      "firstSvcCard": {
+        "x": 301,
+        "y": 296,
+        "w": 671,
+        "h": 85
+      },
+      "expBadge": {
+        "x": 795,
+        "y": 307,
+        "w": 70,
+        "h": 20
+      },
+      "availBadge": {
+        "x": 870,
+        "y": 307,
+        "w": 89,
+        "h": 20
+      },
+      "isoText": {
+        "x": 336,
+        "y": 354,
+        "w": 110,
+        "h": 17
+      },
+      "ctaBtn": {
+        "x": 301,
+        "y": 796,
+        "w": 180,
+        "h": 37
+      }
+    }
+  },
+  "modalTeamInfo": {
+    "names": [
+      "Karthik Reddy",
+      "Sneha Sharma",
+      "Field Specialist",
+      "Mahesh Kumar",
+      "Suresh Babu",
+      "Kishore",
+      "Kishore",
+      "Karan"
+    ],
+    "phones": [
+      "9876543210",
+      "9999999999999",
+      "94676823826",
+      "9456175364",
+      "94676255486"
+    ],
+    "hasFieldSpecialist": true,
+    "kishoreCount": 2,
+    "elevenDigitPhones": [
+      "94676823826",
+      "94676255486"
+    ],
+    "boxes": {
+      "fieldSpecCard": {
+        "x": 301,
+        "y": 401,
+        "w": 334,
+        "h": 87
+      },
+      "kishore1": {
+        "x": 645,
+        "y": 498,
+        "w": 334,
+        "h": 104
+      },
+      "kishore2": {
+        "x": 301,
+        "y": 612,
+        "w": 334,
+        "h": 104
+      },
+      "phone11_1": {
+        "x": 658,
+        "y": 557,
+        "w": 90,
+        "h": 17
+      },
+      "phone11_2": {
+        "x": 658,
+        "y": 689,
+        "w": 89,
+        "h": 17
+      }
+    }
+  }
+}

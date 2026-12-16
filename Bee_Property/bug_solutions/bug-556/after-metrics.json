@@ -1,0 +1,121 @@
+{
+  "phase": "after",
+  "darkBtnTitleBefore": "Switch to Dark Mode",
+  "loginInfo": {
+    "unassociatedCount": 0,
+    "missingIdNameCount": 0,
+    "unlabeledBtnsCount": 0,
+    "forgotPlaceholder": "e.g. sujana@gmail.com",
+    "boxes": {
+      "emailLabel": {
+        "x": 873,
+        "y": 336,
+        "w": 304,
+        "h": 19
+      },
+      "passLabel": {
+        "x": 873,
+        "y": 411,
+        "w": 304,
+        "h": 19
+      },
+      "emailInput": {
+        "x": 873,
+        "y": 360,
+        "w": 304,
+        "h": 38
+      },
+      "passInput": {
+        "x": 873,
+        "y": 435,
+        "w": 304,
+        "h": 38
+      },
+      "eyeBtn": {
+        "x": 1148,
+        "y": 444,
+        "w": 19,
+        "h": 22
+      },
+      "rememberCheckbox": {
+        "x": 873,
+        "y": 488,
+        "w": 13,
+        "h": 13
+      },
+      "forgotInput": {
+        "x": 491,
+        "y": 390,
+        "w": 298,
+        "h": 38
+      },
+      "forgotCloseBtn": {
+        "x": 769,
+        "y": 321,
+        "w": 20,
+        "h": 20
+      }
+    }
+  },
+  "desktopInfo": {
+    "dataTheme": "dark",
+    "headerPillText": "SU Sujana President",
+    "sidebarFooterText": "SU Sujana sujana@gmail.com President",
+    "boxes": {
+      "themeBtn": {
+        "x": 992,
+        "y": 15,
+        "w": 36,
+        "h": 36
+      },
+      "headerPill": {
+        "x": 1088,
+        "y": 14,
+        "w": 164,
+        "h": 38
+      },
+      "sidebarFooter": {
+        "x": 14,
+        "y": 689,
+        "w": 231,
+        "h": 50
+      }
+    }
+  },
+  "mobileInfo": {
+    "asideDisplay": "none",
+    "asideWidth": 0,
+    "mainWidth": 390,
+    "headerWidth": 390,
+    "headerScrollWidth": 390,
+    "bottomNavCount": 5,
+    "bottomNavLabels": [
+      "Dashboard",
+      "Residence",
+      "Services",
+      "Approvals",
+      "More"
+    ],
+    "boxes": {
+      "aside": null,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 59
+      },
+      "main": {
+        "x": 0,
+        "y": 59,
+        "w": 390,
+        "h": 785
+      },
+      "bottomNav": {
+        "x": 0,
+        "y": 787,
+        "w": 390,
+        "h": 57
+      }
+    }
+  }
+}

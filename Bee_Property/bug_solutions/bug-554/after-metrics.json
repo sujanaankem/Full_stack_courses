@@ -1,0 +1,118 @@
+{
+  "phase": "after",
+  "defaultInfo": {
+    "calLabel": "December 2026 (All)",
+    "bannerText": "Entire Month: December 2026",
+    "hasEmptyHeading": false,
+    "emptyText": "",
+    "hasChristmas": true,
+    "hasHeaderBroadcast": true,
+    "hasEmptyBroadcast": false,
+    "allBtnText": "",
+    "hasTodayResetBtn": true,
+    "boxes": {
+      "calBtn": {
+        "x": 852,
+        "y": 92,
+        "w": 189,
+        "h": 29
+      },
+      "bannerSpan": {
+        "x": 328,
+        "y": 146,
+        "w": 193,
+        "h": 20
+      },
+      "headerBroadcast": {
+        "x": 1134,
+        "y": 92,
+        "w": 114,
+        "h": 29
+      },
+      "emptyBroadcast": null,
+      "allBtn": null,
+      "emptyHeading": null,
+      "christmasHeading": {
+        "x": 309,
+        "y": 367,
+        "w": 924,
+        "h": 18
+      },
+      "christmasPriorityBadge": {
+        "x": 381,
+        "y": 335,
+        "w": 89,
+        "h": 26
+      },
+      "christmasCard": {
+        "x": 292,
+        "y": 323,
+        "w": 956,
+        "h": 125
+      }
+    },
+    "christmasPriorityInDefault": "URGENT"
+  },
+  "cardInfo": {
+    "calLabel": "Today, 16 Dec 2026",
+    "bannerText": "Today: Wednesday, December 16, 2026",
+    "hasChristmas": false,
+    "priorityText": "",
+    "scopeText": "",
+    "boxes": {
+      "calBtn": {
+        "x": 858,
+        "y": 92,
+        "w": 183,
+        "h": 29
+      },
+      "bannerSpan": {
+        "x": 328,
+        "y": 146,
+        "w": 253,
+        "h": 20
+      },
+      "card": null,
+      "priorityBadge": null
+    }
+  },
+  "modalInfo": {
+    "defaultScopeValue": "Golden Apartment",
+    "scopeOptions": [
+      {
+        "value": "Golden Apartment",
+        "text": "Golden Apartment"
+      },
+      {
+        "value": "Silver Apartment",
+        "text": "Silver Apartment"
+      },
+      {
+        "value": "Platinum Apartment",
+        "text": "Platinum Apartment"
+      },
+      {
+        "value": "All Apartments",
+        "text": "All Community Apartments"
+      }
+    ],
+    "prioOptions": [
+      "Urgent",
+      "Normal"
+    ],
+    "boxes": {
+      "scopeSelect": {
+        "x": 355,
+        "y": 401,
+        "w": 279,
+        "h": 42
+      },
+      "prioSelect": {
+        "x": 646,
+        "y": 300,
+        "w": 279,
+        "h": 42
+      }
+    }
+  }
+}

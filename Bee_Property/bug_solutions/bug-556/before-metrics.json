@@ -1,0 +1,128 @@
+{
+  "phase": "before",
+  "darkBtnTitleBefore": "Switch to Dark Mode",
+  "loginInfo": {
+    "unassociatedCount": 2,
+    "missingIdNameCount": 4,
+    "unlabeledBtnsCount": 2,
+    "forgotPlaceholder": "e.g. sujana@beeproperty.org",
+    "boxes": {
+      "emailLabel": {
+        "x": 873,
+        "y": 336,
+        "w": 304,
+        "h": 19
+      },
+      "passLabel": {
+        "x": 873,
+        "y": 411,
+        "w": 304,
+        "h": 19
+      },
+      "emailInput": {
+        "x": 873,
+        "y": 360,
+        "w": 304,
+        "h": 38
+      },
+      "passInput": {
+        "x": 873,
+        "y": 435,
+        "w": 304,
+        "h": 38
+      },
+      "eyeBtn": {
+        "x": 1148,
+        "y": 444,
+        "w": 19,
+        "h": 22
+      },
+      "rememberCheckbox": {
+        "x": 873,
+        "y": 488,
+        "w": 13,
+        "h": 13
+      },
+      "forgotInput": {
+        "x": 491,
+        "y": 372,
+        "w": 298,
+        "h": 38
+      },
+      "forgotCloseBtn": {
+        "x": 769,
+        "y": 339,
+        "w": 20,
+        "h": 20
+      }
+    }
+  },
+  "desktopInfo": {
+    "dataTheme": "light",
+    "headerPillText": "JD Sujana VP",
+    "sidebarFooterText": "JD Sujana sujana@gmail.com VP",
+    "boxes": {
+      "themeBtn": {
+        "x": 1024,
+        "y": 15,
+        "w": 36,
+        "h": 36
+      },
+      "headerPill": {
+        "x": 1120,
+        "y": 14,
+        "w": 132,
+        "h": 38
+      },
+      "sidebarFooter": {
+        "x": 14,
+        "y": 689,
+        "w": 231,
+        "h": 50
+      }
+    }
+  },
+  "mobileInfo": {
+    "asideDisplay": "flex",
+    "asideWidth": 260,
+    "mainWidth": 130,
+    "headerWidth": 130,
+    "headerScrollWidth": 344,
+    "bottomNavCount": 7,
+    "bottomNavLabels": [
+      "Home",
+      "Residence",
+      "Services",
+      "Approvals",
+      "Agencies",
+      "Users",
+      "Notices"
+    ],
+    "boxes": {
+      "aside": {
+        "x": 0,
+        "y": 0,
+        "w": 260,
+        "h": 844
+      },
+      "header": {
+        "x": 260,
+        "y": 0,
+        "w": 130,
+        "h": 63
+      },
+      "main": {
+        "x": 260,
+        "y": 63,
+        "w": 130,
+        "h": 781
+      },
+      "bottomNav": {
+        "x": 0,
+        "y": 788,
+        "w": 390,
+        "h": 56
+      }
+    }
+  }
+}

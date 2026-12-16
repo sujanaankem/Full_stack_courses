@@ -1,0 +1,302 @@
+{
+  "phase": "after",
+  "listMetrics": {
+    "rowCount": 10,
+    "brokenImgsCount": 0,
+    "brokenImgsSample": [],
+    "firstBrokenImgBox": null,
+    "ctaText": "Raise Service Request",
+    "ctaBox": {
+      "x": 1133,
+      "y": 60,
+      "w": 188,
+      "h": 30
+    },
+    "showingText": "Showing 1–10 of 18 work orders",
+    "showingBox": {
+      "x": 1107,
+      "y": 240,
+      "w": 195,
+      "h": 20
+    },
+    "sidebarText": "Services 3",
+    "sidebarBox": {
+      "x": 14,
+      "y": 210,
+      "w": 231,
+      "h": 40
+    },
+    "statusSelectBox": {
+      "x": 806,
+      "y": 232,
+      "w": 151,
+      "h": 36
+    },
+    "rejectedBtnBox": null,
+    "rejectedBtnStyle": null,
+    "rejectedRowBox": null,
+    "urgentRowBox": null,
+    "firstImgBox": {
+      "x": 1108,
+      "y": 350,
+      "w": 42,
+      "h": 32
+    },
+    "tableBox": {
+      "x": 294,
+      "y": 307,
+      "w": 1025,
+      "h": 557
+    },
+    "paginationBox": {
+      "x": 293,
+      "y": 865,
+      "w": 1027,
+      "h": 55
+    },
+    "allRowIds": [
+      "1 Power Community Common Area — Corridor Light Flickering Vikram Sharma Complete",
+      "2 Power Community Common Area — Corridor Light Flickering Vikram Sharma Complete",
+      "3 Street Lights Golden Apartment • Tower 2 Tower 2 • Floor 3 — corridor lights i",
+      "4 Lifts Golden Apartment • Tower 1 Tower 1 • Floor 18 — ieurier Kishore Assigned",
+      "5 Staff Golden Apartment • Tower 3 bvhhjhvhvhvhvbvvhv - Approved Manage",
+      "6 Pool Golden Apartment • Tower 1 swimming poolhjgvuvgghfgcfcfchbkjguygyufrtders",
+      "7 Generator Golden Apartment • Tower 1 power cut - Approved Manage",
+      "8 Fire Safety Golden Apartment • Tower 1 water - Approved Manage",
+      "9 Lifts Golden Apartment • Tower 1 lift issue - Approved 5 Manage",
+      "10 Lifts Golden Apartment • Tower 3 lift - Approved 4 Manage"
+    ]
+  },
+  "rejectedScrollInfo": {
+    "rowCountPage2": 8,
+    "rejectedBtnBox": {
+      "x": 1213,
+      "y": 386,
+      "w": 82,
+      "h": 22
+    },
+    "rejectedBtnStyle": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(71, 85, 105)"
+    },
+    "rejectedRowBox": {
+      "x": 294,
+      "y": 371,
+      "w": 1032,
+      "h": 52
+    },
+    "brokenImgBox": null,
+    "urgentRowBox": null,
+    "paginationBox": {
+      "x": 293,
+      "y": 791,
+      "w": 1034,
+      "h": 55
+    }
+  },
+  "pendingApprovalShowing": {
+    "showingText": "Showing 1–1 of 1 work orders",
+    "rows": 1
+  },
+  "openedSr13": true,
+  "modalMetricsTop": {
+    "imgSrc": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20320%22%20width%3D%22800%22%20height%3D%22320%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23FEF3C7%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23FDE68A%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22320%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Cg%20stroke%3D%22%23D97706%22%20stroke-opacity%3D%220.14%22%20stroke-width%3D%221%22%3E%0A%20%20%20%20%20%20%3Cline%20x1%3D%220%22%20y1%3D%2280%22%20x2%3D%22800%22%20y2%3D%2280%22%2F%3E%3Cline%20x1%3D%220%22%20y1%3D%22160%22%20x2%3D%22800%22%20y2%3D%22160%22%2F%3E%3Cline%20x1%3D%220%22%20y1%3D%22240%22%20x2%3D%22800%22%20y2%3D%22240%22%2F%3E%0A%20%20%20%20%20%20%3Cline%20x1%3D%22160%22%20y1%3D%220%22%20x2%3D%22160%22%20y2%3D%22320%22%2F%3E%3Cline%20x1%3D%22320%22%20y1%3D%220%22%20x2%3D%22320%22%20y2%3D%22320%22%2F%3E%3Cline%20x1%3D%22480%22%20y1%3D%220%22%20x2%3D%22480%22%20y2%3D%22320%22%2F%3E%3Cline%20x1%3D%22640%22%20y1%3D%220%22%20x2%3D%22640%22%20y2%3D%22320%22%2F%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22400%22%20cy%3D%22128%22%20r%3D%2256%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.92%22%20stroke%3D%22%23D97706%22%20stroke-opacity%3D%220.35%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate(376%2C104)%20scale(2)%22%3E%3Cpath%20d%3D%22M13%202L4%2014h7l-1%208%209-12h-7l1-8z%22%20fill%3D%22%23D97706%22%20stroke%3D%22%2378350F%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fg%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22218%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%222%22%20fill%3D%22%2378350F%22%3EELECTRICAL%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22246%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22600%22%20fill%3D%22%23D97706%22%3ELighting%20%26amp%3B%20Distribution%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+    "imgBox": {
+      "x": 353,
+      "y": 281,
+      "w": 647,
+      "h": 238
+    },
+    "reportedText": "Electrical Maintenance\nTime: Dec 11, 2026, 8:17 PM\n•\nTicket #SR-2026-00013\nRejected\n1. Issue Photo & Visual Evidence\nClick to Zoom\nPhoto Locked\nVerified Evidence Photo • High Resolution\n2. Description & Problem Details\n6th floor lights were blinking\nReported By: vinnu(flat 101, tower -a, golden apartment)\nRegistered: Dec 11, 2026, 8:17 PM\n3. Location Selection & Asset Mapping\nLocked\nField 1: Place Name *\nGolden Tower 1\nField 2: Floor\n-- Select Floor --\nBasement P2\nBasement P1\nGround Floor\n1st Floor\n2nd Floor\n3rd Floor\n4th Floor\n5th Floor\n6th Floor\n7th Floor\n8th Floor\n9th Floor\n10th Floor\n11th Floor\n12th Floor\n13th Floor\n14th Floor\n15th Floor\n16th Floor\n17th Floor\n18th Floor\n19th Floor\n20th Floor\n21st Floor\n22nd Floor\n23rd Floor\n24th Floor\n25th Floor\n26th Floor\n27th Floor\n28th Floor\n29th Floor\n30th Floor\n31st Floor\n32nd Floor\nRooftop / Terrace\nField 3: Exact Location / Asset\nPassenger Lift #1\nPassenger Lift #2\nService Lift\nFloor Corridor Lighting Panel\nFloor Garbage Chute Hopper\nFire Hose Cabinet & Hydrant\nElectrical Distribution Board (DB)\nEast Wing Staircase\nWest Wing Staircase\nOther\nField 4: Additional Location Details",
+    "reportedBox": {
+      "x": 310,
+      "y": 46,
+      "w": 740,
+      "h": 828
+    },
+    "labels": [
+      {
+        "text": "Field 1: Place Name *",
+        "box": {
+          "x": 352,
+          "y": 782,
+          "w": 221,
+          "h": 18
+        }
+      },
+      {
+        "text": "Field 2: Floor",
+        "box": {
+          "x": 585,
+          "y": 782,
+          "w": 184,
+          "h": 18
+        }
+      },
+      {
+        "text": "Field 3: Exact Location / Asset",
+        "box": {
+          "x": 780,
+          "y": 782,
+          "w": 221,
+          "h": 18
+        }
+      },
+      {
+        "text": "Field 4: Additional Location Details",
+        "box": {
+          "x": 352,
+          "y": 854,
+          "w": 649,
+          "h": 18
+        }
+      }
+    ],
+    "textareaDisabled": true,
+    "textareaBox": {
+      "x": 352,
+      "y": 878,
+      "w": 649,
+      "h": 77
+    },
+    "placeDisabled": true,
+    "hasField3": true
+  },
+  "modalMetricsBottom": {
+    "reportedText": "Electrical Maintenance\nTime: Dec 11, 2026, 8:17 PM\n•\nTicket #SR-2026-00013\nRejected\n1. Issue Photo & Visual Evidence\nClick to Zoom\nPhoto Locked\nVerified Evidence Photo • High Resolution\n2. Description & Problem Details\n6th floor lights were blinking\nReported By: vinnu(flat 101, tower -a, golden apartment)\nRegistered: Dec 11, 2026, 8:17 PM\n3. Location Selection & Asset Mapping\nLocked\nField 1: Place Name *\nGolden Tower 1\nField 2: Floor\n-- Select Floor --\nBasement P2\nBasement P1\nGround Floor\n1st Floor\n2nd Floor\n3rd Floor\n4th Floor\n5th Floor\n6th Floor\n7th Floor\n8th Floor\n9th Floor\n10th Floor\n11th Floor\n12th Floor\n13th Floor\n14th Floor\n15th Floor\n16th Floor\n17th Floor\n18th Floor\n19th Floor\n20th Floor\n21st Floor\n22nd Floor\n23rd Floor\n24th Floor\n25th Floor\n26th Floor\n27th Floor\n28th Floor\n29th Floor\n30th Floor\n31st Floor\n32nd Floor\nRooftop / Terrace\nField 3: Exact Location / Asset\nPassenger Lift #1\nPassenger Lift #2\nService Lift\nFloor Corridor Lighting Panel\nFloor Garbage Chute Hopper\nFire Hose Cabinet & Hydrant\nElectrical Distribution Board (DB)\nEast Wing Staircase\nWest Wing Staircase\nOther\nField 4: Additional Location Details",
+    "reportedBox": {
+      "x": 310,
+      "y": 46,
+      "w": 740,
+      "h": 828
+    },
+    "fieldGridBox": {
+      "x": 352,
+      "y": 656,
+      "w": 649,
+      "h": 60
+    },
+    "sec3Box": {
+      "x": 310,
+      "y": 46,
+      "w": 740,
+      "h": 828
+    },
+    "labels": [
+      {
+        "text": "Field 1: Place Name *",
+        "box": {
+          "x": 352,
+          "y": 656,
+          "w": 221,
+          "h": 18
+        }
+      },
+      {
+        "text": "Field 2: Floor",
+        "box": {
+          "x": 585,
+          "y": 656,
+          "w": 184,
+          "h": 18
+        }
+      },
+      {
+        "text": "Field 3: Exact Location / Asset",
+        "box": {
+          "x": 780,
+          "y": 656,
+          "w": 221,
+          "h": 18
+        }
+      },
+      {
+        "text": "Field 4: Additional Location Details",
+        "box": {
+          "x": 352,
+          "y": 728,
+          "w": 649,
+          "h": 18
+        }
+      }
+    ],
+    "textareaDisabled": true,
+    "textareaBox": {
+      "x": 352,
+      "y": 752,
+      "w": 649,
+      "h": 77
+    }
+  },
+  "submitMetrics": {
+    "headerText": "Raise Service Request",
+    "headerBox": {
+      "x": 288,
+      "y": 21,
+      "w": 191,
+      "h": 24
+    },
+    "h1Text": "Raise Service Request",
+    "h1Box": {
+      "x": 292,
+      "y": 91,
+      "w": 1029,
+      "h": 30
+    },
+    "submitBtnText": "Raise Service Request",
+    "submitBtnBox": {
+      "x": 1054,
+      "y": 849,
+      "w": 225,
+      "h": 37
+    }
+  },
+  "networkReqs": [
+    {
+      "method": "GET",
+      "url": "http://localhost:3001/src/pages/MaintenanceDues.jsx?t=1797443662315"
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://bpm-backend-80wo.onrender.com/api/v1/service-requests?page=1&limit=10"
+    },
+    {
+      "method": "GET",
+      "url": "https://bpm-backend-80wo.onrender.com/api/v1/service-requests?page=1&limit=10"
+    },
+    {
+      "method": "GET",
+      "url": "http://bpm.runasp.net/api/Maintenance?page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "url": "https://bpm-backend-80wo.onrender.com/api/v1/service-requests?page=2&limit=10"
+    },
+    {
+      "method": "GET",
+      "url": "https://bpm-backend-80wo.onrender.com/api/v1/service-requests?page=3&limit=10"
+    },
+    {
+      "method": "GET",
+      "url": "https://bpm-backend-80wo.onrender.com/api/v1/service-requests?page=4&limit=10"
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://bpm-backend-80wo.onrender.com/api/v1/service-requests?page=2&limit=10"
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://bpm-backend-80wo.onrender.com/api/v1/service-requests?page=3&limit=10"
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://bpm-backend-80wo.onrender.com/api/v1/service-requests?page=4&limit=10"
+    },
+    {
+      "method": "GET",
+      "url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20320%22%20width%3D%22800%22%20height%3D%22320%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23DBEAFE%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23BFDBFE%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22320%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Cg%20stroke%3D%22%232563EB%22%20stroke-opacity%3D%220.14%22%20stroke-width%3D%221%22%3E%0A%20%20%20%20%20%20%3Cline%20x1%3D%220%22%20y1%3D%2280%22%20x2%3D%22800%22%20y2%3D%2280%22%2F%3E%3Cline%20x1%3D%220%22%20y1%3D%22160%22%20x2%3D%22800%22%20y2%3D%22160%22%2F%3E%3Cline%20x1%3D%220%22%20y1%3D%22240%22%20x2%3D%22800%22%20y2%3D%22240%22%2F%3E%0A%20%20%20%20%20%20%3Cline%20x1%3D%22160%22%20y1%3D%220%22%20x2%3D%22160%22%20y2%3D%22320%22%2F%3E%3Cline%20x1%3D%22320%22%20y1%3D%220%22%20x2%3D%22320%22%20y2%3D%22320%22%2F%3E%3Cline%20x1%3D%22480%22%20y1%3D%220%22%20x2%3D%22480%22%20y2%3D%22320%22%2F%3E%3Cline%20x1%3D%22640%22%20y1%3D%220%22%20x2%3D%22640%22%20y2%3D%22320%22%2F%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22400%22%20cy%3D%22128%22%20r%3D%2256%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.92%22%20stroke%3D%22%232563EB%22%20stroke-opacity%3D%220.35%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate(376%2C104)%20scale(2)%22%3E%3Crect%20x%3D%225%22%20y%3D%223%22%20width%3D%2214%22%20height%3D%2218%22%20rx%3D%222%22%20fill%3D%22none%22%20stroke%3D%22%231E3A8A%22%20stroke-width%3D%221.8%22%2F%3E%3Cline%20x1%3D%2212%22%20y1%3D%223%22%20x2%3D%2212%22%20y2%3D%2221%22%20stroke%3D%22%232563EB%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M8.5%2010l-1.5-2%201.5-2M15.5%2014l1.5%202-1.5%202%22%20stroke%3D%22%231E3A8A%22%20stroke-width%3D%221.5%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22218%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%222%22%20fill%3D%22%231E3A8A%22%3ELIFT%20%26amp%3B%20ELEVATOR%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22246%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22600%22%20fill%3D%22%232563EB%22%3ECab%20%26amp%3B%20Hoistway%20Maintenance%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+    }
+  ],
+  "failedImgs": [],
+  "pageErrors": []
+}

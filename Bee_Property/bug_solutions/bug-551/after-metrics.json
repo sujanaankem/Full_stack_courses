@@ -1,0 +1,450 @@
+{
+  "dashboardInfo": {
+    "residentsCardText": "RESIDENTS | 4 | 2 flats • +2 family",
+    "residentsCardBox": {
+      "x": 1065,
+      "y": 135,
+      "w": 183,
+      "h": 105
+    }
+  },
+  "floorWiseInfo": {
+    "selects": [
+      {
+        "value": "Golden Apartment",
+        "selectedText": "Golden Apartment",
+        "optionCount": 4,
+        "box": {
+          "x": 352,
+          "y": 304,
+          "w": 162,
+          "h": 20
+        },
+        "scrollWidth": 162,
+        "clientWidth": 162
+      },
+      {
+        "value": "All",
+        "selectedText": "All Flats (Occupied & Unoccupied)",
+        "optionCount": 3,
+        "box": {
+          "x": 657,
+          "y": 427,
+          "w": 261,
+          "h": 36
+        },
+        "scrollWidth": 259,
+        "clientWidth": 259
+      }
+    ],
+    "floorScrollerCount": 7,
+    "floorScrollerBox": {
+      "x": 1040,
+      "y": 15,
+      "w": 36,
+      "h": 36
+    },
+    "floorDropdownBtnBox": {
+      "x": 460,
+      "y": 427,
+      "w": 185,
+      "h": 36
+    },
+    "floorDropdownText": "All 40 Floors",
+    "occSelectBox": {
+      "x": 657,
+      "y": 427,
+      "w": 261,
+      "h": 36
+    },
+    "legendText": "Legend: Vacant / Unoccupied Flat Owner Tenant",
+    "legendBox": {
+      "x": 858,
+      "y": 506,
+      "w": 383,
+      "h": 32
+    },
+    "paginationBox": {
+      "x": 292,
+      "y": 558,
+      "w": 949,
+      "h": 52
+    },
+    "addBtnBox": {
+      "x": 1107,
+      "y": 95,
+      "w": 134,
+      "h": 30
+    },
+    "floorRows": [
+      {
+        "text": "FLAT NO STATUS RESIDENT / ALLOTTEE CONTACT PHONE PARKING SLOT ACTION",
+        "bg": "rgb(241, 245, 249)",
+        "box": {
+          "x": 319,
+          "y": 704,
+          "w": 900,
+          "h": 54
+        }
+      },
+      {
+        "text": "101 Golden Apartment • Tower 1 Flat Owner V vinnu +2 family vinnu@gmail.com 7286968274 Unassigned View Profile",
+        "bg": "rgba(79, 70, 229, 0.04)",
+        "box": {
+          "x": 319,
+          "y": 758,
+          "w": 900,
+          "h": 82
+        }
+      },
+      {
+        "text": "102 Golden Apartment • Tower 1 Vacant Available for occupancy or title verification — — + Assign Resident",
+        "bg": "rgba(245, 158, 11, 0.06)",
+        "box": {
+          "x": 319,
+          "y": 839,
+          "w": 900,
+          "h": 75
+        }
+      },
+      {
+        "text": "103 Golden Apartment • Tower 1 Vacant Available for occupancy or title verification — — + Assign Resident",
+        "bg": "rgba(245, 158, 11, 0.06)",
+        "box": {
+          "x": 319,
+          "y": 914,
+          "w": 900,
+          "h": 75
+        }
+      },
+      {
+        "text": "104 Golden Apartment • Tower 1 Vacant Available for occupancy or title verification — — + Assign Resident",
+        "bg": "rgba(245, 158, 11, 0.06)",
+        "box": {
+          "x": 319,
+          "y": 989,
+          "w": 900,
+          "h": 75
+        }
+      },
+      {
+        "text": "105 Golden Apartment • Tower 1 Vacant Available for occupancy or title verification — — + Assign Resident",
+        "bg": "rgba(245, 158, 11, 0.06)",
+        "box": {
+          "x": 319,
+          "y": 1064,
+          "w": 900,
+          "h": 75
+        }
+      },
+      {
+        "text": "106 Golden Apartment • Tower 1 Vacant Available for occupancy or title verification — — + Assign Resident",
+        "bg": "rgba(245, 158, 11, 0.06)",
+        "box": {
+          "x": 319,
+          "y": 1139,
+          "w": 900,
+          "h": 75
+        }
+      },
+      {
+        "text": "107 Golden Apartment • Tower 1 Vacant Available for occupancy or title verification — — + Assign Resident",
+        "bg": "rgba(245, 158, 11, 0.06)",
+        "box": {
+          "x": 319,
+          "y": 1214,
+          "w": 900,
+          "h": 75
+        }
+      }
+    ],
+    "statsSample": [
+      {
+        "text": "TOTAL RESIDENTS | 4 | 2 flats • +2 family | FLAT OWNERS | 2 | 100% of occupied flats | TENANTS | 0 | 0% of occupied flats | TOTAL TOWERS | 3 | TOTAL FLATS | 1080 | 2 Occupied • 1078 Vacant",
+        "box": {
+          "x": 292,
+          "y": 152,
+          "w": 949,
+          "h": 99
+        }
+      },
+      {
+        "text": "TOTAL RESIDENTS | 4 | 2 flats • +2 family",
+        "box": {
+          "x": 292,
+          "y": 152,
+          "w": 227,
+          "h": 99
+        }
+      },
+      {
+        "text": "TOTAL RESIDENTS | 4 | 2 flats • +2 family",
+        "box": {
+          "x": 309,
+          "y": 171,
+          "w": 105,
+          "h": 61
+        }
+      },
+      {
+        "text": "FLAT OWNERS | 2 | 100% of occupied flats",
+        "box": {
+          "x": 533,
+          "y": 152,
+          "w": 227,
+          "h": 99
+        }
+      },
+      {
+        "text": "FLAT OWNERS | 2 | 100% of occupied flats",
+        "box": {
+          "x": 550,
+          "y": 171,
+          "w": 120,
+          "h": 61
+        }
+      },
+      {
+        "text": "TENANTS | 0 | 0% of occupied flats",
+        "box": {
+          "x": 774,
+          "y": 152,
+          "w": 227,
+          "h": 99
+        }
+      }
+    ],
+    "snippet": "Bee Property\nRWA PORTAL\nNAVIGATION\nDashboard\nResidence\nServices\n4\nApprovals\nAgencies\nUsers\nAnnouncements\nSU\nSujana\nsujana@gmail.com\nPresident\nLogout\nResidence\n3\nSU\nSujana\nPresident\nResidence\nTower & Floor Wise\nList Directory\nAdd Resident\n\nTOTAL RESIDENTS\n\n4\n2 flats • +2 family\n\nFLAT OWNERS\n\n2\n100% of occupied flats\n\nTENANTS\n\n0\n0% of occupied flats\nTOTAL TOWERS\n3\nTOTAL FLATS\n1080\n2 Occupied • 1078 Vacant\nAll Apartments\nGolden Apartment\nSilver Apartment\nPlatinum Apartment\n3 Blocks • 2 Occupied • 4 Members\nHide Filters\nAll\nSELECT TOWER:\nTower 1\n40F\n359 Vacant\nTower 2\n40F\n360 Vacant\nTower 3\n40F\n359 Vacant\nFLOOR & OCCUPANCY:\nAll 40 Floors\nAll Flats (Occupied & Unoccupied)\nOccupied Flats Only\nUnoccupied / Vacant Flats Only\nGolden Apartment (All Towers)\nLegend:\nVacant / Unoccupied\nFlat Owner\nTenant\nFloors\n1–3\n/\n40\nPage\n1 / 14\n1\n2\n…\n14\nFLOOR 1\nLevel 1 of 40 • Golden Apartment (All Towers)\n2 Occu"
+  },
+  "listDirInfo": {
+    "selects": [
+      {
+        "value": "Golden Apartment",
+        "selectedText": "Golden Apartment",
+        "box": {
+          "x": 352,
+          "y": 304,
+          "w": 162,
+          "h": 20
+        }
+      },
+      {
+        "value": "All",
+        "selectedText": "All Resident Types",
+        "box": {
+          "x": 317,
+          "y": 401,
+          "w": 185,
+          "h": 36
+        }
+      },
+      {
+        "value": "25",
+        "selectedText": "25",
+        "box": {
+          "x": 582,
+          "y": 401,
+          "w": 78,
+          "h": 36
+        }
+      }
+    ],
+    "towerFilterBtnBox": null,
+    "perPageGroupBox": {
+      "x": 514,
+      "y": 401,
+      "w": 146,
+      "h": 36
+    },
+    "rowsCount": 2,
+    "rows": [
+      "v vinnu ID: 143 Tower 1 Golden Apartment Floor 1 101 Flat Owner 7286968274 vinnu@gmail.com Unassigned None Profile",
+      "r rajesh ID: 146 Tower 3 Golden Apartment Floor 1 103 Flat Owner 7896543210 Unassigned None Profile"
+    ]
+  },
+  "addResInfo": {
+    "headerTitleText": "Add Resident",
+    "headerTitleBox": {
+      "x": 288,
+      "y": 21,
+      "w": 117,
+      "h": 24
+    },
+    "selects": [
+      {
+        "label": "1. Apartment Complex",
+        "value": "6",
+        "selectedText": "Golden Apartment (3 Towers • 1080 Flats)",
+        "options": [
+          "-- Select Apartment Complex --",
+          "Golden Apartment (3 Towers • 1080 Flats)",
+          "Silver Apartment (3 Towers • 1080 Flats)",
+          "Platinum Apartment (3 Towers • 1080 Flats)"
+        ],
+        "optionCount": 4,
+        "box": {
+          "x": 334,
+          "y": 324,
+          "w": 425,
+          "h": 42
+        }
+      },
+      {
+        "label": "2. Tower / Block",
+        "value": "GOLD-T1",
+        "selectedText": "Tower 1 (40 Floors • 360 Flats)",
+        "options": [
+          "-- Select Tower (3 blocks) --",
+          "Tower 1 (40 Floors • 360 Flats)",
+          "Tower 2 (40 Floors • 360 Flats)",
+          "Tower 3 (40 Floors • 360 Flats)"
+        ],
+        "optionCount": 4,
+        "box": {
+          "x": 775,
+          "y": 324,
+          "w": 425,
+          "h": 42
+        }
+      },
+      {
+        "label": "3. Floor Level",
+        "value": "All",
+        "selectedText": "All Floors (1 - 40)",
+        "options": [
+          "All Floors (1 - 40)",
+          "Floor 1",
+          "Floor 2",
+          "Floor 3",
+          "Floor 4",
+          "Floor 5",
+          "Floor 6",
+          "Floor 7",
+          "Floor 8",
+          "Floor 9",
+          "Floor 10",
+          "Floor 11"
+        ],
+        "optionCount": 41,
+        "box": {
+          "x": 334,
+          "y": 426,
+          "w": 425,
+          "h": 42
+        }
+      },
+      {
+        "label": "4. Flat / Unit Number",
+        "value": "",
+        "selectedText": "-- Select Flat Number (360 units) --",
+        "options": [
+          "-- Select Flat Number (360 units) --",
+          "101 • [Occupied: vinnu (Flat Owner)]",
+          "102 • [Vacant / Available]",
+          "103 • [Vacant / Available]",
+          "104 • [Vacant / Available]",
+          "105 • [Vacant / Available]",
+          "106 • [Vacant / Available]",
+          "107 • [Vacant / Available]",
+          "108 • [Vacant / Available]",
+          "109 • [Vacant / Available]",
+          "201 • [Vacant / Available]",
+          "202 • [Vacant / Available]"
+        ],
+        "optionCount": 362,
+        "box": {
+          "x": 775,
+          "y": 426,
+          "w": 425,
+          "h": 42
+        }
+      }
+    ],
+    "formCardBox": {
+      "x": 334,
+      "y": 187,
+      "w": 865,
+      "h": 629
+    }
+  },
+  "addResCascadeInfo": {
+    "selects": [
+      {
+        "value": "6",
+        "selectedText": "Golden Apartment (3 Towers • 1080 Flats)",
+        "optionCount": 4,
+        "optionsSample": [
+          "-- Select Apartment Complex --",
+          "Golden Apartment (3 Towers • 1080 Flats)",
+          "Silver Apartment (3 Towers • 1080 Flats)",
+          "Platinum Apartment (3 Towers • 1080 Flats)"
+        ],
+        "box": {
+          "x": 334,
+          "y": 324,
+          "w": 425,
+          "h": 42
+        }
+      },
+      {
+        "value": "GOLD-T1",
+        "selectedText": "Tower 1 (40 Floors • 360 Flats)",
+        "optionCount": 4,
+        "optionsSample": [
+          "-- Select Tower (3 blocks) --",
+          "Tower 1 (40 Floors • 360 Flats)",
+          "Tower 2 (40 Floors • 360 Flats)",
+          "Tower 3 (40 Floors • 360 Flats)"
+        ],
+        "box": {
+          "x": 775,
+          "y": 324,
+          "w": 425,
+          "h": 42
+        }
+      },
+      {
+        "value": "1",
+        "selectedText": "Floor 1",
+        "optionCount": 41,
+        "optionsSample": [
+          "All Floors (1 - 40)",
+          "Floor 1",
+          "Floor 2",
+          "Floor 3",
+          "Floor 4",
+          "Floor 5",
+          "Floor 6",
+          "Floor 7"
+        ],
+        "box": {
+          "x": 334,
+          "y": 426,
+          "w": 425,
+          "h": 42
+        }
+      },
+      {
+        "value": "",
+        "selectedText": "-- Select Flat Number (9 units) --",
+        "optionCount": 11,
+        "optionsSample": [
+          "-- Select Flat Number (9 units) --",
+          "101 • [Occupied: vinnu (Flat Owner)]",
+          "102 • [Vacant / Available]",
+          "103 • [Vacant / Available]",
+          "104 • [Vacant / Available]",
+          "105 • [Vacant / Available]",
+          "106 • [Vacant / Available]",
+          "107 • [Vacant / Available]"
+        ],
+        "box": {
+          "x": 775,
+          "y": 426,
+          "w": 425,
+          "h": 42
+        }
+      }
+    ]
+  }
+}

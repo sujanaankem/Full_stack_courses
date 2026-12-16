@@ -1,0 +1,108 @@
+{
+  "phase": "after",
+  "dashboardInfo": {
+    "cardText": "ACTIVE AGENCIES 1 Facility vendors",
+    "box": {
+      "x": 872,
+      "y": 135,
+      "w": 183,
+      "h": 105
+    }
+  },
+  "agenciesInfo": {
+    "activeText": "ACTIVE AGENCIES 1 1 operational",
+    "inactiveText": "INACTIVE AGENCIES 0 0 paused / expired",
+    "hasVedam": false,
+    "vedamPhoneText": "",
+    "oneEmpText": "",
+    "redBtnText": "Service Requests",
+    "boxes": {
+      "activeStat": {
+        "x": 486,
+        "y": 137,
+        "w": 182,
+        "h": 104
+      },
+      "inactiveStat": {
+        "x": 679,
+        "y": 137,
+        "w": 182,
+        "h": 104
+      },
+      "vedamCard": null,
+      "vedamPhone": null,
+      "oneEmpBtn": null,
+      "redServicesBtn": {
+        "x": 581,
+        "y": 559,
+        "w": 165,
+        "h": 36
+      }
+    }
+  },
+  "modalServicesInfo": {
+    "closeBtnAria": "Close agency details modal",
+    "hasExpBadge": false,
+    "hasAvailBadge": false,
+    "hasIsoText": false,
+    "ctaText": "View Service Requests",
+    "boxes": {
+      "closeBtn": {
+        "x": 947,
+        "y": 77,
+        "w": 32,
+        "h": 32
+      },
+      "firstSvcCard": {
+        "x": 301,
+        "y": 296,
+        "w": 671,
+        "h": 85
+      },
+      "expBadge": null,
+      "availBadge": null,
+      "isoText": null,
+      "ctaBtn": {
+        "x": 301,
+        "y": 796,
+        "w": 198,
+        "h": 37
+      }
+    }
+  },
+  "modalTeamInfo": {
+    "names": [
+      "Karthik Reddy",
+      "Sneha Sharma",
+      "Mahesh Kumar",
+      "Suresh Babu",
+      "Kishore",
+      "Praveen",
+      "Karan"
+    ],
+    "phones": [
+      "9876543210"
+    ],
+    "hasFieldSpecialist": false,
+    "kishoreCount": 1,
+    "elevenDigitPhones": [],
+    "boxes": {
+      "fieldSpecCard": null,
+      "kishore1": {
+        "x": 301,
+        "y": 516,
+        "w": 334,
+        "h": 87
+      },
+      "kishore2": null,
+      "phone11_1": null,
+      "phone11_2": null,
+      "firstTeamGrid": {
+        "x": 301,
+        "y": 304,
+        "w": 678,
+        "h": 412
+      }
+    }
+  }
+}

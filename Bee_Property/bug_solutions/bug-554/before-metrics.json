@@ -1,0 +1,113 @@
+{
+  "phase": "before",
+  "defaultInfo": {
+    "calLabel": "Today, 16 Dec 2026",
+    "bannerText": "Today: Tuesday, 10 November 2026",
+    "hasEmptyHeading": false,
+    "emptyText": "",
+    "hasChristmas": false,
+    "hasHeaderBroadcast": true,
+    "hasEmptyBroadcast": false,
+    "allBtnText": "All (4)",
+    "hasTodayResetBtn": false,
+    "boxes": {
+      "calBtn": {
+        "x": 858,
+        "y": 92,
+        "w": 183,
+        "h": 29
+      },
+      "bannerSpan": {
+        "x": 328,
+        "y": 146,
+        "w": 229,
+        "h": 20
+      },
+      "headerBroadcast": {
+        "x": 1134,
+        "y": 92,
+        "w": 114,
+        "h": 29
+      },
+      "emptyBroadcast": null,
+      "allBtn": {
+        "x": 1198,
+        "y": 148,
+        "w": 37,
+        "h": 15
+      },
+      "emptyHeading": null,
+      "christmasHeading": null
+    }
+  },
+  "cardInfo": {
+    "hasChristmas": true,
+    "priorityText": "NORMAL",
+    "scopeText": "Golden Apartment",
+    "boxes": {
+      "card": {
+        "x": 292,
+        "y": 323,
+        "w": 956,
+        "h": 127
+      },
+      "priorityBadge": {
+        "x": 381,
+        "y": 335,
+        "w": 76,
+        "h": 28
+      }
+    }
+  },
+  "modalInfo": {
+    "defaultScopeValue": "All Apartments",
+    "scopeOptions": [
+      {
+        "value": "All Apartments",
+        "text": "All Apartments (Entire Community)"
+      },
+      {
+        "value": "Golden Apartment",
+        "text": "Golden Apartment"
+      },
+      {
+        "value": "Silver Apartment",
+        "text": "Silver Apartment"
+      },
+      {
+        "value": "Platinum Apartment",
+        "text": "Platinum Apartment"
+      },
+      {
+        "value": "green city",
+        "text": "green city"
+      },
+      {
+        "value": "Osadia Private Residence",
+        "text": "Osadia Private Residence"
+      },
+      {
+        "value": "vedam mahal",
+        "text": "vedam mahal"
+      }
+    ],
+    "prioOptions": [
+      "Urgent",
+      "Normal"
+    ],
+    "boxes": {
+      "scopeSelect": {
+        "x": 355,
+        "y": 401,
+        "w": 279,
+        "h": 42
+      },
+      "prioSelect": {
+        "x": 646,
+        "y": 300,
+        "w": 279,
+        "h": 42
+      }
+    }
+  }
+}
